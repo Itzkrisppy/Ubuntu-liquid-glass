@@ -1,0 +1,8 @@
+#!/bin/sh
+# liquid-glass [settings|on|off|status]
+here=/usr/share/gnome-shell/extensions/liquid-glass@krisppy.local
+case "${1:-settings}" in
+    settings) exec /usr/bin/gjs -m "$here/settings.js" ;;
+    on|off|status) exec /usr/bin/gjs -m "$here/setup.js" "$1" ;;
+    *) echo "Usage: liquid-glass [settings|on|off|status]" >&2; exit 2 ;;
+esac

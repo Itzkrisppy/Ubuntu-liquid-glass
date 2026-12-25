@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Dock and Bar
+Comment=Size and look of the glass dock and the top bar
+Exec=liquid-glass settings
+Icon=local.krisppy.LiquidGlass
+Categories=Settings;DesktopSettings;GTK;
+Keywords=dock;bar;glass;panel;size;icons;
+StartupNotify=true
+StartupWMClass=local.krisppy.LiquidGlass

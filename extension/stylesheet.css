@@ -1,0 +1,36 @@
+/* The bar itself is clear: only its two capsules are glass. */
+#panel.liquid-glass { background-color: transparent; background-gradient-direction: none; box-shadow: none; border: none; font-weight: 500; }
+#panel.liquid-glass #panelLeft { margin-left: 8px; padding: 0 5px; spacing: 0; }
+#panel.liquid-glass #panelRight { margin-right: 8px; padding: 0 5px; spacing: 0; }
+#panel.liquid-glass .panel-button { color: #fff; margin: 7px 0; padding: 0 2px; border: none; background-color: transparent; box-shadow: none; -natural-hpadding: 9px; -minimum-hpadding: 6px; text-shadow: 0 1px 2px rgba(0,0,0,0.35); transition-duration: 140ms; }
+#panel.liquid-glass .panel-button:hover { background-color: rgba(255,255,255,0.16); }
+#panel.liquid-glass .panel-button:active, #panel.liquid-glass .panel-button:checked { background-color: rgba(255,255,255,0.26); }
+#panel.liquid-glass .panel-button .clock, #panel.liquid-glass .panel-button.clock-display .clock { background-color: transparent; border: none; box-shadow: none; margin: 0; padding: 0 6px; }
+.glass-logo { icon-size: 1.16em; }
+.glass-app-name { font-weight: 800; padding: 0 3px; }
+.glass-window-name { max-width: 320px; }
+
+/* Menus */
+.liquid-glass.popup-menu-boxpointer, .liquid-glass .popup-menu-boxpointer, .popup-menu-boxpointer.liquid-glass { -arrow-background-color: transparent; -arrow-border-color: transparent; -arrow-border-width: 0; -arrow-box-shadow: none; -boxpointer-gap: 7px; }
+.liquid-glass .popup-menu-content, .liquid-glass .quick-settings, .liquid-glass .candidate-popup-content { background-color: transparent; border: none; box-shadow: none; }
+.liquid-glass .popup-menu-item { border-radius: 10px; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.3); }
+.liquid-glass .calendar-day, .liquid-glass .calendar-day-heading { background-color: transparent; }
+.liquid-glass .calendar-day.calendar-today { background-color: -st-accent-color; }
+.liquid-glass .popup-separator-menu-item .popup-separator-menu-item-separator { background-color: rgba(255,255,255,0.14); }
+.liquid-glass .quick-toggle-has-menu { background-color: transparent; }
+.liquid-glass .quick-toggle, .liquid-glass .quick-toggle-menu-button, .liquid-glass .icon-button { background-color: rgba(255,255,255,0.13); }
+.liquid-glass .quick-toggle:hover, .liquid-glass .quick-toggle-menu-button:hover, .liquid-glass .icon-button:hover { background-color: rgba(255,255,255,0.2); }
+.liquid-glass .quick-toggle:checked, .liquid-glass .quick-toggle-menu-button:checked { background-color: -st-accent-color; }
+.liquid-glass .message, .liquid-glass .events-button, .liquid-glass .world-clocks-button, .liquid-glass .weather-button { background-color: rgba(255,255,255,0.10); border: none; box-shadow: none; }
+
+/* Dock. All sizes that can be set are in sizes() in desktop.js. */
+#dashtodockContainer.bottom.liquid-glass #dash .dash-background { border: none; }
+#dashtodockContainer.bottom.liquid-glass #dash #dashtodockDashContainer { padding: 0 13px; }
+#dashtodockContainer.bottom.liquid-glass #dash .dash-item-container .overview-icon,
+#dashtodockContainer.bottom.liquid-glass #dash .dash-item-container .app-well-app:hover .overview-icon,
+#dashtodockContainer.bottom.liquid-glass #dash .dash-item-container .app-well-app.focused .overview-icon,
+#dashtodockContainer.bottom.liquid-glass #dash .dash-item-container .overview-tile.focused .overview-icon,
+#dashtodockContainer.bottom.liquid-glass #dash .dash-item-container .overview-tile:hover .overview-icon { background-color: transparent; border: none; box-shadow: none; }
+#dashtodockContainer.bottom.liquid-glass #dash .dash-separator { background-color: rgba(255,255,255,0.28); }
+#dashtodockContainer.bottom.liquid-glass #dash .app-grid-running-dot, #dashtodockContainer.bottom.liquid-glass #dash .app-well-app-running-dot { background-color: rgba(255,255,255,0.9); }
+.dash-label { background-color: rgba(38,38,44,0.82); border: 1px solid rgba(255,255,255,0.22); color: #fff; border-radius: 11px; padding: 5px 11px; }

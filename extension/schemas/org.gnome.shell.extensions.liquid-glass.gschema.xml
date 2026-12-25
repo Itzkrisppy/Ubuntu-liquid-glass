@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.liquid-glass" path="/org/gnome/shell/extensions/liquid-glass/">
+    <key name="dock-growth" type="d">
+      <range min="0" max="1"/>
+      <default>0.8</default>
+      <summary>How much larger the icon under the mouse gets</summary>
+    </key>
+    <key name="dock-reach" type="i">
+      <range min="60" max="400"/>
+      <default>190</default>
+      <summary>How far to the sides the others grow with it (pixels)</summary>
+    </key>
+    <key name="dock-space" type="i">
+      <range min="-4" max="60"/>
+      <default>6</default>
+      <summary>Room between the icons and the rim of the dock (pixels): how high it is</summary>
+    </key>
+    <key name="dock-between" type="i">
+      <range min="0" max="40"/>
+      <default>2</default>
+      <summary>Room on each side of an icon (pixels)</summary>
+    </key>
+    <key name="dock-width" type="i">
+      <range min="0" max="2400"/>
+      <default>0</default>
+      <summary>How much wider the dock is than its icons need (pixels)</summary>
+    </key>
+    <key name="dock-edge" type="i">
+      <range min="0" max="40"/>
+      <default>8</default>
+      <summary>Room between the dock and the edge of the screen (pixels)</summary>
+    </key>
+    <key name="dock-radius" type="i">
+      <range min="0" max="48"/>
+      <default>24</default>
+      <summary>How round the corners of the dock are (pixels)</summary>
+    </key>
+    <key name="bar-height" type="i">
+      <range min="30" max="64"/>
+      <default>38</default>
+      <summary>Height of the top bar (pixels)</summary>
+    </key>
+    <key name="bar-text" type="d">
+      <range min="0.8" max="1.6"/>
+      <default>1.0</default>
+      <summary>Size of the text and icons in the top bar</summary>
+    </key>
+    <key name="bar-radius" type="i">
+      <range min="0" max="32"/>
+      <default>16</default>
+      <summary>How round the capsules are (pixels)</summary>
+    </key>
+    <key name="bar-clock-right" type="b">
+      <default>true</default>
+      <summary>The clock at the far right instead of in the middle</summary>
+    </key>
+    <key name="frost" type="d">
+      <range min="0" max="2"/>
+      <default>1.0</default>
+      <summary>How milky the glass is</summary>
+    </key>
+    <key name="dark" type="d">
+      <range min="0" max="2"/>
+      <default>1.0</default>
+      <summary>How dark the glass is</summary>
+    </key>
+    <key name="blur" type="d">
+      <range min="0" max="2"/>
+      <default>1.0</default>
+      <summary>How blurred what lies behind the glass is</summary>
+    </key>
+    <key name="light" type="d">
+      <range min="0" max="2"/>
+      <default>1.0</default>
+      <summary>How bright the moving light is; at 0 nothing moves</summary>
+    </key>
+    <key name="frost-colour" type="s">
+      <default>'#ccd9eb'</default>
+      <summary>Colour of the frost</summary>
+    </key>
+    <key name="glass-colour" type="s">
+      <default>'#121317'</default>
+      <summary>Colour of the glass itself</summary>
+    </key>
+    <key name="edge-colour" type="s">
+      <default>'#ffffff'</default>
+      <summary>Colour of the light on the edge</summary>
+    </key>
+    <key name="light-colour" type="s">
+      <default>'#ffffff'</default>
+      <summary>Colour of the moving light</summary>
+    </key>
+    <key name="grain" type="d">
+      <range min="0" max="3"/>
+      <default>1.0</default>
+      <summary>How grainy the frost is</summary>
+    </key>
+    <key name="edge" type="d">
+      <range min="0" max="2"/>
+      <default>1.0</default>
+      <summary>How bright the edge is</summary>
+    </key>
+    <key name="vivid" type="d">
+      <range min="0" max="2"/>
+      <default>1.0</default>
+      <summary>How strong the colours behind the glass are</summary>
+    </key>
+  </schema>
+</schemalist>
