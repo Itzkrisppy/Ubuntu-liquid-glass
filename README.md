@@ -1,4 +1,4 @@
-# Liquid Glass
+# Ubuntu Liquid Glass
 
 A glass dock and top bar for Ubuntu. The dock's icons swell under the mouse; the bar gets glass capsules,
 a system menu and the name of the app in front. The app **Dock and Bar** changes size, colours and behaviour.
