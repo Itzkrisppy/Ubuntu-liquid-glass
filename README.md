@@ -8,8 +8,8 @@ a system menu and the name of the app in front. The app **Dock and Bar** changes
 ## Install
 
 ```bash
-git clone https://github.com/Itzkrisppy/liquid-glass.git
-cd liquid-glass
+git clone https://github.com/Itzkrisppy/Ubuntu-liquid-glass.git
+cd Ubuntu-liquid-glass
 ./install.sh
 ```
 
