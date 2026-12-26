@@ -11,6 +11,7 @@ const EASE = 45;      // how quickly they follow (milliseconds)
 /** Room under the icons, down to the edge of the screen. */
 export const footRoom = () => chosen['dock-space'] + 2 + chosen['dock-edge'];
 
+const PUFF = 10;      // how much higher the glass gets while icons that grow to twice their size do (pixels)
 const SIDE = 13;      // room beside the first and the last icon, as in stylesheet.css (pixels)
 const MOST = 0.88;    // the widest it gets, as a part of the screen
 
@@ -78,7 +79,8 @@ export class GlassDock {
         }
         this._magnify(away);
         if (this._swell === 0)
-            this._rim(this._items().reduce((sum, item) => sum + item.get_preferred_width(-1)[1], 0), 0);
+            this._rim(this._items().reduce((sum, item) => sum + item.get_preferred_width(-1)[1], 0));
+        this._glass.swell(Math.round(PUFF * Math.min(1, chosen.puff) * chosen['dock-growth'] * this._swell));
         this._glass.follow(away);
     }
 
@@ -86,11 +88,11 @@ export class GlassDock {
         return [...this._dash._box.get_children(), this._dash._showAppsIcon].filter(c => c?.visible);
     }
 
-    /** Room beside the icons: as much as was chosen, and so much that the glass keeps its width while they grow and shrink. */
-    _rim(now, grown) {
+    /** Room beside the icons: as much as was chosen. The glass widens and narrows with them. */
+    _rim(now) {
         const rest = this._rest ? this._rest.wide : now;
         const most = Main.layoutManager.primaryMonitor.width * MOST - 2 * SIDE;
-        const glass = Math.max(rest + grown, Math.min(most, rest + chosen['dock-width']));
+        const glass = Math.max(now, Math.min(most, rest + chosen['dock-width'] + now - rest));
         const room = Math.max(0, Math.round(glass) - now) + 2 * SIDE;
         const left = Math.floor(room / 2);
         const style = room === 2 * SIDE ? null : `padding: 0 ${room - left}px 0 ${left}px;`;
@@ -160,10 +162,7 @@ export class GlassDock {
                 picture.set_size(size, size);
             }
         }
-        this._rest = {key, widths, wide: items.reduce((sum, item) => sum + widths.get(item), 0), grown: 0};
-        // The most they ever take together, wherever the mouse is.
-        for (let spot = 0; spot <= this._rest.wide; spot += 8)
-            this._rest.grown = Math.max(this._rest.grown, this._lay(items, spot - this._rest.wide / 2, 1).wide - this._rest.wide);
+        this._rest = {key, widths, wide: items.reduce((sum, item) => sum + widths.get(item), 0)};
     }
 
     _release() {
@@ -262,7 +261,7 @@ export class GlassDock {
             item.child.set_scale(sizes[i], sizes[i]);
             item.set_width(wide);
         });
-        this._rim(done, this._rest.grown * this._swell);
+        this._rim(done);
         dash.queue_redraw(); // on with the next frame
     }
 

@@ -3,5 +3,5 @@
   "name": "Liquid Glass",
   "description": "A glass dock that swells under the mouse, and a top bar with glass capsules, a system menu and the name of the app in front.",
   "shell-version": ["50"],
-  "version-name": "1.0.0"
+  "version-name": "1.1.0"
 }

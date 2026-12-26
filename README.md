@@ -18,7 +18,7 @@ Then log out and back in. The installer moves Ubuntu's dock to the bottom, which
 To install on several computers, run `./build.sh` once and copy the `.deb` from `dist/`. On each one:
 
 ```bash
-sudo apt install ./liquid-glass_1.0.0_all.deb
+sudo apt install ./liquid-glass_1.1.0_all.deb
 ```
 
 ```bash

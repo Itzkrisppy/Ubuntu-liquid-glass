@@ -23,6 +23,15 @@
 .liquid-glass .quick-toggle:checked, .liquid-glass .quick-toggle-menu-button:checked { background-color: -st-accent-color; }
 .liquid-glass .message, .liquid-glass .events-button, .liquid-glass .world-clocks-button, .liquid-glass .weather-button { background-color: rgba(255,255,255,0.10); border: none; box-shadow: none; }
 
+/* White on glass, in Ubuntu's light style too. */
+.liquid-glass .popup-menu-content, .liquid-glass .quick-settings, .liquid-glass .quick-toggle, .liquid-glass .quick-toggle-menu-button, .liquid-glass .icon-button,
+.liquid-glass .message, .liquid-glass .message-title, .liquid-glass .message-body, .liquid-glass .message-list-placeholder, .liquid-glass .calendar, .liquid-glass .calendar-month-label, .liquid-glass .calendar-day,
+.liquid-glass .calendar-day-heading, .liquid-glass .calendar-month-header .pager-button, .liquid-glass .datemenu-today-button, .liquid-glass .datemenu-today-button .day-label, .liquid-glass .datemenu-today-button .date-label,
+.liquid-glass .events-button, .liquid-glass .events-title, .liquid-glass .event-placeholder, .liquid-glass .event-summary, .liquid-glass .event-time, .liquid-glass .world-clocks-button, .liquid-glass .world-clocks-header, .liquid-glass .weather-button, .liquid-glass .weather-header { color: #fff; }
+.liquid-glass .calendar-month-header .calendar-month-label, .liquid-glass .calendar-month-header .pager-button, .liquid-glass .message-list-clear-button { color: #fff; background-color: rgba(255,255,255,0.10); border: none; box-shadow: none; }
+.liquid-glass .calendar-month-header .pager-button:hover, .liquid-glass .message-list-clear-button:hover { background-color: rgba(255,255,255,0.2); }
+.liquid-glass .calendar-day.calendar-other-month, .liquid-glass .calendar-week-number { color: rgba(255,255,255,0.55); }
+
 /* Dock. All sizes that can be set are in sizes() in desktop.js. */
 #dashtodockContainer.bottom.liquid-glass #dash .dash-background { border: none; }
 #dashtodockContainer.bottom.liquid-glass #dash #dashtodockDashContainer { padding: 0 13px; }

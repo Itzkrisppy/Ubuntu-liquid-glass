@@ -33,7 +33,7 @@
     </key>
     <key name="dock-radius" type="i">
       <range min="0" max="48"/>
-      <default>24</default>
+      <default>34</default>
       <summary>How round the corners of the dock are (pixels)</summary>
     </key>
     <key name="bar-height" type="i">
@@ -54,6 +54,15 @@
     <key name="bar-clock-right" type="b">
       <default>true</default>
       <summary>The clock at the far right instead of in the middle</summary>
+    </key>
+    <key name="glass-clear" type="b">
+      <default>true</default>
+      <summary>Clear glass that bends what lies behind it, instead of frosted glass</summary>
+    </key>
+    <key name="puff" type="d">
+      <range min="0" max="2"/>
+      <default>1.0</default>
+      <summary>How plump clear glass is</summary>
     </key>
     <key name="frost" type="d">
       <range min="0" max="2"/>

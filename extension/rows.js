@@ -43,6 +43,10 @@ const PAGES = [
         ]],
     ]],
     ['Glass', 'weather-fog-symbolic', [
+        ['Kind', [
+            {key: 'glass-clear', name: 'Clear glass', hint: 'Off: frosted, milky and blurred all over'},
+            {key: 'puff', name: 'Puffiness', hint: 'How plump clear glass is; all the way down it is flat', from: 0, to: 2, step: 0.05, say: v => v < 0.01 ? 'Flat' : percent(v)},
+        ]],
         ['Frost', [
             {key: 'frost', name: 'Amount', hint: 'How milky the glass is', from: 0, to: 2, step: 0.05, say: percent},
             {key: 'frost-colour', name: 'Colour', colour: true},
